@@ -1,0 +1,20 @@
+{
+  "id": "festy-hireme",
+  "name": "Festy Hire Me",
+  "description": "A simple app where you can hire me for graphic design, explore my themes, and check out my NFTs.",
+  "website": "https://actionable-fall-9802.glide.page",
+  "iconUrl": "https://i.postimg.cc/GhKRK75z/Festy-Logo1.png",
+  "screenshots": [
+    "https://i.postimg.cc/jSNyKx2N/screenshot1.png"
+  ],
+  "categories": ["Productivity", "Portfolio"],
+  "themeColor": "#4A90E2",
+  "splashBackgroundColor": "#FFFFFF",
+  "searchTags": ["graphic design", "NFT", "portfolio", "hire me", "themes"],
+  "marketingTags": ["graphic design services", "creative portfolio", "NFT themes"],
+  "social": {
+    "title": "Hire Festy for Graphic Design",
+    "description": "Get professional graphic design services, explore my themes, and check out my NFTs — all in one app!",
+    "image": "https://i.postimg.cc/GhKRK75z/Festy-Logo1.png"
+  }
+}
